@@ -1,0 +1,14 @@
+- id: pre-seed-and-seed-funds
+  name: "Pre-Seed & Seed Funds"
+- id: multi-stage-vc-firms
+  name: "Multi-Stage VC Firms"
+- id: growth-and-late-stage-funds
+  name: "Growth & Late-Stage Funds"
+- id: accelerators
+  name: "Accelerators"
+- id: startup-studios
+  name: "Startup Studios"
+- id: corporate-venture-capital
+  name: "Corporate Venture Capital"
+- id: impact-and-climate-funds
+  name: "Impact & Climate Funds"

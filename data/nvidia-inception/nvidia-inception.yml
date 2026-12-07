@@ -1,0 +1,10 @@
+name: "NVIDIA Inception"
+description: "Accelerator program based in Santa Clara, United States. Focus: a program for startups building with accelerated computing."
+source_url: "https://www.nvidia.com/en-us/startups/"
+category: "Accelerators"
+tags:
+  - "global"
+  - "ai"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nvidia.com.ico"
+markdown: "## Details\n\n- Headquarters: Santa Clara, United States\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/startups/>\n"
+updated_at: "2026-12-07 18:04"

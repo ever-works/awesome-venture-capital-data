@@ -1,0 +1,32 @@
+- id: africa
+  name: "Africa"
+- id: ai
+  name: "AI"
+- id: asia
+  name: "Asia"
+- id: b2b-saas
+  name: "B2B SaaS"
+- id: climate
+  name: "Climate"
+- id: consumer
+  name: "Consumer"
+- id: crypto
+  name: "Crypto"
+- id: deep-tech
+  name: "Deep Tech"
+- id: europe
+  name: "Europe"
+- id: fintech
+  name: "Fintech"
+- id: global
+  name: "Global"
+- id: health
+  name: "Health"
+- id: latin-america
+  name: "Latin America"
+- id: middle-east
+  name: "Middle East"
+- id: north-america
+  name: "North America"
+- id: oceania
+  name: "Oceania"
