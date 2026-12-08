@@ -1,18 +1,19 @@
-company_name: "Awesome Venture Capital"
+company_name: Awesome Venture Capital
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome Venture Capital"
-initial_prompt: "A curated directory of venture capital firms, seed funds, accelerators and startup studios, grouped by stage, with sectors and headquarters where each firm states them. Categories: Pre-Seed & Seed Funds, Multi-Stage VC Firms, Growth & Late-Stage Funds, Accelerators, Startup Studios, Corporate Venture Capital, Impact & Climate Funds. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-venture-capital-website"
-company_website: "https://vc.ever.works"
+name: Awesome Venture Capital
+initial_prompt: "A curated directory of venture capital firms, seed funds,
+  accelerators and startup studios, grouped by stage, with sectors and
+  headquarters where each firm states them. Categories: Pre-Seed & Seed Funds,
+  Multi-Stage VC Firms, Growth & Late-Stage Funds, Accelerators, Startup
+  Studios, Corporate Venture Capital, Impact & Climate Funds. For every item
+  capture the official website, a short factual description written fresh, the
+  pricing model, and for open-source items the repository and license."
+website_repo: ever-works/awesome-venture-capital-website
+company_website: https://vc.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +25,12 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "Venture Capital"
-    hero_title: "Find the Right"
-    hero_title_gradient: "Investors for Your Startup"
-    hero_description: "A curated directory of venture capital firms, seed funds, accelerators and startup studios, grouped by stage, with sectors and headquarters where each firm states them."
+    hero_badge_text: Venture Capital
+    hero_title: Find the Right
+    hero_title_gradient: Investors for Your Startup
+    hero_description: A curated directory of venture capital firms, seed funds,
+      accelerators and startup studios, grouped by stage, with sectors and
+      headquarters where each firm states them.
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +40,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
